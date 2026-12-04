@@ -1,0 +1,13 @@
+year,item,airport,value
+2011,flights scheduled to arrive in the year,JFK,94401
+2011,flights scheduled to arrive in the year,LGA,97940
+2011,airport-hours in the sample,Both,12886
+2011,calendar hours in the sample,Both,6443
+2011,flights scheduled into the sample hours,Both,182690
+2011,of them with a valid arrival,Both,176007
+2011,valid arrivals on time or early (percent),Both,60.6402018101553
+2011,median delay of the late arrivals (minutes),Both,20
+2011,valid arrivals more than 120 minutes late (percent),Both,2.85500008522388
+2011,airport-hours with no cancelled flight (percent),Both,77.4483936054633
+2011,next pickups within twelve hours that could be mapped,JFK,831461
+2011,next pickups within twelve hours that could be mapped,LGA,1596882

@@ -1,0 +1,51 @@
+\begin{table}[htbp]\centering
+\caption{Airport recovery, driver receipts and fare allocation across years}\label{tab:crossyear_compact}
+\small\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}l@{\hspace{12pt}}rr@{}}\toprule
+Outcome & 2011 & 2012\\
+\midrule
+\addlinespace[3pt]
+\multicolumn{3}{@{}l}{\textit{A. Taxi pickups at the airport}}\\
+Scheduled hour & $-$5.953\sym{***} & $-$5.939\sym{***}\\
+ & (0.736) & (1.113)\\
+Hours 2--5 after, sum & 10.119\sym{***} & 16.346\sym{***}\\
+ & (1.370) & (2.488)\\
+Observations (airport-hours) & 12,874 & 12,238\\
+\addlinespace[3pt]
+\multicolumn{3}{@{}l}{\textit{B. Drop-offs with complete twelve-hour receipts}}\\
+Located next pickup at the same airport, no time limit (pp) & $-$0.617\sym{***} & $-$0.264\sym{***}\\
+ & (0.085) & (0.088)\\
+Next pickup at the same airport, 60 min (pp) & $-$0.960\sym{***} & $-$0.318\\
+ & (0.159) & (0.214)\\
+Next pickup outside, 60 min (pp) & 0.454\sym{***} & 0.241\sym{***}\\
+ & (0.075) & (0.090)\\
+Receipts, first two hours (USD) & $-$0.257\sym{***} & $-$0.128\sym{**}\\
+ & (0.049) & (0.060)\\
+Receipts from outside pickups, first two hours (USD) & $-$0.001 & $-$0.041\\
+ & (0.031) & (0.044)\\
+Receipts, twelve hours (USD) & $-$0.255\sym{***} & $-$0.088\\
+ & (0.064) & (0.091)\\
+Observations (drop-offs) & 2,650,197 & 2,445,548\\
+\addlinespace[3pt]
+\multicolumn{3}{@{}l}{\textit{C. Receipts by location of the next pickup: same airport less city (USD)}}\\
+First two hours & $-$0.370\sym{***} & $-$0.112\\
+ & (0.090) & (0.107)\\
+Twelve hours & $-$0.402\sym{***} & $-$0.128\\
+ & (0.144) & (0.164)\\
+First two hours, peak and adverse weather & $-$0.578\sym{**} & 0.836\sym{***}\\
+ & (0.255) & (0.280)\\
+Twelve hours, peak and adverse weather & $-$0.477 & 1.249\sym{***}\\
+ & (0.393) & (0.425)\\
+Observations (drop-offs) & 2,086,584 & 1,898,466\\
+\addlinespace[3pt]
+\multicolumn{3}{@{}l}{\textit{D. Share of additional airport receipts, hours 2--5 (\%)}}\\
+Previous trip ended elsewhere in hour $+2$ or later & 57.3 & 59.5\\
+ & [45.0, 69.6] & [49.9, 69.1]\\
+\quad Usual share & 35.3 & 36.4\\
+Dropped off at this airport in hours $-2$ to $+1$ & 5.9 & 8.8\\
+ & [$-$0.2, 12.0] & [3.0, 14.5]\\
+\quad Usual share & 13.2 & 12.7\\
+\bottomrule\end{tabular}\end{adjustbox}
+\notes{\textit{Notes.} One observation is an airport in a clock hour in Panels A and D and a drop-off with complete twelve-hour receipts in Panels B and C. Each entry comes from the regression of the corresponding table of the paper, with its fixed effects and controls, estimated on each year separately; 2012 leaves out October 27 to November 11. Panel A follows main Table~\ref*{tab:airport}. Panel B gives the pooled coefficients of main Tables~\ref*{tab:matching} and~\ref*{tab:receipts}; the row without a time limit, from Panel A of main Table~\ref*{tab:matching}, is conditional on a located next trip (2,628,820 and 2,411,062 drop-offs, fewer than the other rows). Panel C gives the difference between the two next-pickup paths of main Table~\ref*{tab:pathincome} and, for peak hours with adverse weather as defined within each year, main Table~\ref*{tab:weather_main}. Panel D gives two groups of drivers of main Table~\ref*{tab:ledger} on the airport-hours of Panel A: their share of the additional airport receipts, its 95 percent delta-method interval in brackets, and their usual share. The groups can overlap; hours are counted from the scheduled arrival hour. The other coefficients are per ten additional minutes of mean arrival delay. Observations of Panels B and C are after fixed-effect singleton removal. $R^2$, which includes the fixed effects, is 0.962 and 0.959 in Panel A and lies between 0.299 and 0.600 in Panels B and C. Parentheses give standard errors clustered by date in Panel A and by driver and date in Panels B and C. One, two and three stars denote two-sided significance at 10, 5 and 1 percent.}
+\end{table}
