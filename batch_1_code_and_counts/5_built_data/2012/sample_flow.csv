@@ -1,9 +1,0 @@
-rule,kept
-airport drop-off events,3257162
-S1 flights were scheduled to arrive in the drop-off hour,2929302
-"S2 at least one of them arrived, so delay is defined",2927244
-S3 weather and inbound-trip controls are known,2926741
-S4 both airports have an event in the clock hour,2810201
-S5 outside the Sandy days: the matching cohort,2729285
-of which: receipts complete for two hours,2625236
-of which: receipts complete for twelve hours: the earnings cohort,2448407
