@@ -1,9 +1,0 @@
-Spherical geometry (s2) switched off
-02:32:26 2012 trips in a vehicle conflict 8193 
-although coordinates are longitude/latitude, st_union assumes that they are
-planar
-02:39:42 2012 groups done 16 
-02:46:56 2012 groups done 32 
-02:54:07 2012 groups done 48 
-03:01:20 2012 groups done 64 
-03:01:20 LINKED_TRIPS_COMPLETE 2012 trips 178544324 sequence not ok 191515 JFK drop-offs 1288462 LGA drop-offs 2159932 
