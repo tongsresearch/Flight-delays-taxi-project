@@ -4,11 +4,13 @@ Replication data and R code for the paper by Shun Tong, University of Delaware. 
 
 ## Start here
 
-**To reproduce the entire analysis**, open [RUN_ALL_FROM_RAW.R](RUN_ALL_FROM_RAW.R) in RStudio and click **Source**. This builds both years from the original trip and fare records, fits the regressions, runs the three trip-level measurement checks and generates the exhibits.
+**To reproduce the paper from the original taxi records**, open [RUN_ALL_FROM_RAW.R](RUN_ALL_FROM_RAW.R) in RStudio and click **Source**. This builds the two years, estimates the main regressions and additional checks, and writes the nine main tables, five supplementary tables, four figures and graphical abstract.
+
+**To regenerate the tables and figures using the published estimates**, open [RUN_ME.R](RUN_ME.R) and click **Source**. The repository includes the estimates and the taxi-zone map. The panel-based option below re-estimates the models and the five additional diagnostic outputs using `panels.zip`.
 
 ### Before the first full run
 
-1. Download the repository using **Code → Download ZIP**, then extract it. You can also clone the repository with Git.
+1. Download and extract the [current repository source](https://github.com/tongsresearch/Flight-delays-taxi-project/archive/refs/heads/main.zip) using **Code → Download ZIP** on the `main` branch. You can also clone the repository with Git.
 2. Download `FOIL2011.zip` and `FOIL2012.zip` from the [Illinois Data Bank](https://doi.org/10.13012/J8PN93H8). Keep both archives compressed and place them next to the extracted repository folder. The launcher also accepts them inside `1_raw_data/`. The repository supplies the remaining inputs. The R launcher reads the bundled flight and weather files automatically.
 3. Install R and 7-Zip with its `7z` executable. The raw import also uses `grep` and `sed`. The reference run used macOS. Install the R packages once in the RStudio Console.
 
@@ -20,7 +22,7 @@ install.packages(c("data.table", "DBI", "duckdb", "fixest", "ggplot2", "sf", "pa
 
 Click **Source** in `RUN_ALL_FROM_RAW.R`, or run `Rscript RUN_ALL_FROM_RAW.R` at the command line. Each invocation creates a separate run in a sibling folder named after the repository with the suffix `-runs`. For example, a download extracted as `Flight-delays-taxi-project-main/` writes to `Flight-delays-taxi-project-main-runs/` alongside it. The console prints the exact run directory and progress. Allow several hours and enough disk space for the two trip archives (16.2 GB), cleaned trip tables (17.6 GB) and temporary working files. The build releases intermediate trip files after their final use.
 
-Inside the new run directory, look in `3_results/estimates/` for the 37 result CSVs, `3_results/tables/` for the 14 LaTeX tables, `3_results/figures/` for the four paper figures and graphical abstract, and `3_results/logs/` for step-by-step logs. The repository also includes the reference estimates, tables, figures and logs from the verified run. To check the inputs and tools before allocating a new run, use `Rscript RUN_ALL_FROM_RAW.R --check`.
+Inside the new run directory, look in `3_results/estimates/` for the 42 result CSVs, `3_results/tables/` for the 14 LaTeX tables, `3_results/figures/` for the four paper figures and graphical abstract, and `3_results/logs/` for step-by-step logs. The repository also includes the reference estimates, tables, figures and logs from the verified run. To check the inputs and tools before allocating a new run, use `Rscript RUN_ALL_FROM_RAW.R --check`.
 
 ### Shorter runs
 
@@ -31,13 +33,13 @@ Inside the new run directory, look in `3_results/estimates/` for the 37 result C
 
 Only the panel-based shortcut needs the released panels. Extract `panels.zip` into the project root so that `5_built_data/panels/` contains the panel files. If the extracted panels are already elsewhere, set `TAXI_PANELS` to that directory. [Release assets](https://github.com/tongsresearch/Flight-delays-taxi-project/releases)
 
-The exhibits run reads the published estimates and taxi-zone map automatically. It also recalculates the two cross-year summaries from the annual estimates. The panel analysis takes about 30 minutes on the author's machine. It reports when it skips the three Section 8 checks that need the 2011 trip table and events. Each shorter run also gets its own directory in the sibling `-runs` folder. The console prints the path to its results. Use `options(taxi.mode = NULL)` to reset the short RStudio entry to its default.
+The exhibits run reads the published estimates and taxi-zone map automatically. It also recalculates the two cross-year summaries from the annual estimates. It reports when it skips the three Section 8 checks that need the 2011 trip table and events. Each shorter run also gets its own directory in the sibling `-runs` folder. The console prints the path to its results. Use `options(taxi.mode = NULL)` to reset the short RStudio entry to its default.
 
 ## Find a result
 
 | Where to look | What it contains |
 |---|---|
-| [`3_results/estimates.zip`](3_results/estimates.zip) | 37 CSVs with estimates, counts and checks behind the paper |
+| [`3_results/estimates.zip`](3_results/estimates.zip) | 42 CSVs with estimates, counts and checks, including pre-arrival gate timing, receipts after hour two and weather-by-commuting-period contrasts |
 | [`3_results/tables/`](3_results/tables/) and [`3_results/figures/`](3_results/figures/) | Paper and supplement exhibits generated by R |
 | [`2_code/README.md`](2_code/README.md) | Map from paper exhibits to R scripts and results files |
 | [`2_code/DATA_CLEANING.md`](2_code/DATA_CLEANING.md) and [`2_code/REGRESSIONS.md`](2_code/REGRESSIONS.md) | Sample construction, variable definitions and regression specifications |
@@ -55,7 +57,7 @@ The NYC Taxi and Limousine Commission released the trip and fare records under t
 
 The flight and weather archive contains 25 monthly flight files from the Bureau of Transportation Statistics and observations from the Iowa Environmental Mesonet at JFK, LaGuardia and origin airports. The taxi-zone map and airport time-zone lookup are separate files under `1_raw_data/`. The lookup comes from `airportsdata` (commit `47ae282`). [Flight and weather inputs](1_raw_data/flight_and_weather.zip)
 
-The two optional release assets supply intermediate data. `panels.zip` contains the panels used by the regressions, and `events.zip` contains records for individual airport drop-offs. The full run constructs both from the raw inputs. [Release assets](https://github.com/tongsresearch/Flight-delays-taxi-project/releases)
+The two data attachments in [release v1.0](https://github.com/tongsresearch/Flight-delays-taxi-project/releases/tag/v1.0) supply intermediate data. `panels.zip` contains the panels used by the regressions, and `events.zip` contains records for individual airport drop-offs. The full run constructs both from the raw inputs. [Release assets](https://github.com/tongsresearch/Flight-delays-taxi-project/releases)
 
 The checksum manifest lists the packaged flight and weather inputs, estimates and logs, along with the individual data files at their analysis paths. To verify the inputs for a full run, including both original FOIL files, use `Rscript RUN_ALL_FROM_RAW.R --check`. [Checksum manifest](SHA256SUMS.txt)
 

@@ -1,0 +1,32 @@
+\begin{table}[htbp]\centering
+\caption{Location of the next pickup, 2011}\label{tab:matching}
+\small\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}l@{\hspace{12pt}}rrr@{}}\toprule
+Outcome & Pooled & JFK & LaGuardia\\
+\midrule
+\addlinespace[3pt]
+\multicolumn{4}{@{}l}{\textit{A. Eventual location, conditional on a located next trip}}\\
+Same airport, eventual & $-$0.617\sym{***} & $-$0.434\sym{***} & $-$0.717\sym{***}\\
+ & (0.085) & (0.105) & (0.122)\\
+Observations (drop-offs) & 2,628,820 & 928,569 & 1,700,251\\
+\addlinespace[3pt]
+\multicolumn{4}{@{}l}{\textit{B. Next pickup within sixty minutes, complete-receipts sample}}\\
+Same airport, 60 min & $-$0.960\sym{***} & $-$0.993\sym{***} & $-$0.942\sym{***}\\
+ & (0.159) & (0.215) & (0.221)\\
+Outside, 60 min & 0.454\sym{***} & 0.250\sym{***} & 0.567\sym{***}\\
+ & (0.075) & (0.083) & (0.105)\\
+\quad Other airport & 0.151\sym{***} & 0.199\sym{***} & 0.124\sym{**}\\
+ & (0.042) & (0.053) & (0.056)\\
+\quad Manhattan & 0.212\sym{***} & $-$0.005 & 0.331\sym{***}\\
+ & (0.046) & (0.047) & (0.064)\\
+\quad Other locations & 0.092\sym{***} & 0.056\sym{**} & 0.112\sym{***}\\
+ & (0.022) & (0.023) & (0.028)\\
+No next trip within hour & 0.512\sym{***} & 0.747\sym{***} & 0.383\sym{**}\\
+ & (0.122) & (0.167) & (0.163)\\
+Next record unlocated & $-$0.006 & $-$0.004 & $-$0.007\\
+ & (0.004) & (0.004) & (0.005)\\
+Observations (drop-offs) & 2,650,197 & 938,994 & 1,711,203\\
+\bottomrule\end{tabular}\end{adjustbox}
+\notes{\textit{Notes.} Each observation is a 2011 yellow-taxi drop-off at JFK or LaGuardia with complete receipts for the following twelve hours. Coefficients are percentage-point changes per ten additional minutes of mean flight arrival delay at the drop-off airport and hour. Panel A requires a usable, located next trip in the same calendar year and places no time limit on that trip. Panel B starts the sixty-minute clock at drop-off and retains events with no trip or an unlocated next record. Outside combines the three indented rows below it: the other airport, Manhattan and all other located pickups away from the drop-off airport. Pooled coefficients average the two airport slopes using their shares of estimation events. All regressions include airport-specific fixed effects for driver, date, weekday-hour and inbound origin, calendar-hour fixed effects, and flight, weather and inbound-trip controls. Flight controls include the cancelled or diverted share and scheduled arrivals; weather controls include wind, visibility, temperature, precipitation and a missing-precipitation indicator. Scheduled arrivals, wind, visibility and temperature enter in levels and squares. Inbound-trip controls are duration and distance. $R^2$, which includes the fixed effects, lies between 0.053 and 0.414 across the regressions of the table. Parentheses give standard errors clustered by driver and date. One, two and three stars denote two-sided significance at 10, 5 and 1 percent.}
+\end{table}

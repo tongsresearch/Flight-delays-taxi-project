@@ -1,0 +1,23 @@
+\begin{table}[htbp]\centering
+\caption{Airport activity around the scheduled arrival hour, 2011}\label{tab:airport}
+\small\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}l@{\hspace{12pt}}rrr@{}}\toprule
+Hours & Taxi pickups & Domestic arrivals & Receipts (USD)\\
+\midrule
+Hours $-3$ to $-1$, sum & $-$3.049\sym{***} & $-$0.273\sym{***} & $-$84.999\sym{**}\\
+ & (0.929) & (0.038) & (33.178)\\
+Scheduled hour & $-$5.953\sym{***} & $-$0.419\sym{***} & $-$199.994\sym{***}\\
+ & (0.736) & (0.034) & (25.793)\\
+Hour 1 after & $-$1.411\sym{**} & 0.119\sym{***} & $-$56.714\sym{***}\\
+ & (0.575) & (0.034) & (20.076)\\
+Hours 2--5 after, sum & 10.119\sym{***} & 0.429\sym{***} & 322.981\sym{***}\\
+ & (1.370) & (0.046) & (44.205)\\
+Hours 6--12 after, sum & $-$1.315 & 0.049 & $-$65.577\\
+ & (1.525) & (0.044) & (49.923)\\
+\midrule
+Observations (airport-hours) & 12,874 & 12,874 & 12,874\\
+$R^2$ & 0.962 & 0.892 & 0.953\\
+\bottomrule\end{tabular}\end{adjustbox}
+\notes{\textit{Notes.} One observation is an airport in a clock hour. Columns count taxi pickups and reporting domestic flights reaching the gate, and sum fares plus recorded tips from the airport pickups with usable amounts (USD). Each entry is the change per ten additional minutes of mean delay in the scheduled arrival hour, averaged equally across JFK and LaGuardia. Multi-hour rows sum hourly coefficients. Delay and cancelled or diverted flight shares enter jointly from hours $-3$ through $+12$, with indicators for undefined adjacent-hour measures. All regressions include airport-specific fixed effects for date and weekday-hour, calendar-hour fixed effects, and flight and weather controls. Controls are scheduled arrivals, wind, visibility and temperature in levels and squares, precipitation and a missing-precipitation indicator. $R^2$ includes the fixed effects. Parentheses give standard errors clustered by date. One, two and three stars denote two-sided significance at 10, 5 and 1 percent.}
+\end{table}

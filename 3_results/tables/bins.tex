@@ -1,0 +1,21 @@
+\begin{table}[htbp]\centering
+\caption{Outcomes by mean delay, 2011}\label{tab:bins}
+\small\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}l@{\hspace{12pt}}rrrr@{}}\toprule
+Delay (min) & Same airport, 60 min (pp) & Time to pickup (min) & First 2 h (USD) & 12 h (USD)\\
+\midrule
+5--15 & $-$1.653\sym{***} & 0.531 & $-$0.377\sym{***} & $-$0.175\\
+ & (0.408) & (0.753) & (0.122) & (0.211)\\
+15--30 & $-$2.818\sym{***} & 1.744\sym{*} & $-$0.923\sym{***} & $-$0.919\sym{***}\\
+ & (0.637) & (1.032) & (0.194) & (0.315)\\
+30--60 & $-$3.599\sym{***} & 2.704\sym{*} & $-$1.178\sym{***} & $-$1.135\sym{***}\\
+ & (0.989) & (1.490) & (0.292) & (0.419)\\
+60 or above & $-$6.934\sym{***} & 8.962\sym{***} & $-$1.741\sym{***} & $-$2.088\sym{***}\\
+ & (1.765) & (2.607) & (0.527) & (0.651)\\
+\midrule
+Observations (drop-offs) & 2,650,197 & 2,637,262 & 2,650,197 & 2,650,197\\
+$R^2$ & 0.414 & 0.378 & 0.303 & 0.575\\
+\bottomrule\end{tabular}\end{adjustbox}
+\notes{\textit{Notes.} Each observation is a 2011 yellow-taxi drop-off at JFK or LaGuardia with complete receipts for the following twelve hours. Each row compares the indicated airport-hour mean arrival delay with the reference group below five minutes. Finite upper endpoints are excluded. Outcomes follow the driver from drop-off. The first column measures the probability of a same-airport next pickup within sixty minutes in percentage points. Time to pickup includes travel outside the airport. It takes the value 720 minutes when no next trip starts within twelve hours and is missing when the next record is unlocated. Receipts sum fare plus recorded tips over the first two or twelve hours. Entries are pooled coefficients, which average the two airport coefficients using the airports' shares of estimation events. All regressions include airport-specific fixed effects for driver, date, weekday-hour and inbound origin, calendar-hour fixed effects, and flight, weather and inbound-trip controls. Flight controls include the cancelled or diverted share and scheduled arrivals; weather controls include wind, visibility, temperature, precipitation and a missing-precipitation indicator. Scheduled arrivals, wind, visibility and temperature enter in levels and squares. Inbound-trip controls are duration and distance. $R^2$ includes the fixed effects. Parentheses give standard errors clustered by driver and date. One, two and three stars denote two-sided significance at 10, 5 and 1 percent.}
+\end{table}

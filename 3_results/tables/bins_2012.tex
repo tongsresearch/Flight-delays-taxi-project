@@ -1,0 +1,21 @@
+\begin{table}[htbp]\centering
+\caption{Outcomes by mean delay, 2012}\label{tab:bins_2012}
+\small\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}l@{\hspace{12pt}}rrrr@{}}\toprule
+Delay (min) & Same airport, 60 min (pp) & Time to pickup (min) & First 2 h (USD) & 12 h (USD)\\
+\midrule
+5--15 & $-$1.194\sym{***} & 1.403\sym{**} & $-$0.460\sym{***} & $-$0.467\sym{**}\\
+ & (0.396) & (0.672) & (0.125) & (0.213)\\
+15--30 & $-$1.881\sym{***} & 0.440 & $-$0.456\sym{**} & $-$0.355\\
+ & (0.664) & (1.088) & (0.206) & (0.345)\\
+30--60 & $-$4.589\sym{***} & 3.643\sym{**} & $-$1.357\sym{***} & $-$1.368\sym{***}\\
+ & (1.019) & (1.492) & (0.371) & (0.527)\\
+60 or above & $-$2.813 & 1.367 & $-$1.418\sym{**} & $-$1.008\\
+ & (2.031) & (2.866) & (0.555) & (0.877)\\
+\midrule
+Observations (drop-offs) & 2,445,548 & 2,425,093 & 2,445,548 & 2,445,548\\
+$R^2$ & 0.405 & 0.391 & 0.320 & 0.600\\
+\bottomrule\end{tabular}\end{adjustbox}
+\notes{\textit{Notes.} The table repeats main Table~\ref*{tab:bins} for 2012, with the same outcomes, fixed effects and controls. Each observation is a 2012 yellow-taxi drop-off at JFK or LaGuardia with complete receipts for the following twelve hours; October 27 to November 11 are left out. Each row compares the indicated airport-hour mean arrival delay with the reference group below five minutes. Finite upper endpoints are excluded. The four groups hold 30.3, 11.0, 6.4 and 3.1 percent of the drop-offs with complete receipts (31.8, 13.6, 7.0 and 4.6 percent in 2011). Time to pickup takes the value 720 minutes when no next trip starts within twelve hours and is missing when the next record is unlocated. Entries are pooled coefficients, which average the two airport coefficients using the airports' shares of estimation events. $R^2$ includes the fixed effects. Parentheses give standard errors clustered by driver and date. One, two and three stars denote two-sided significance at 10, 5 and 1 percent.}
+\end{table}

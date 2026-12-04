@@ -1,0 +1,27 @@
+\begin{table}[htbp]\centering
+\caption{Airport drop-offs and event-weighted means, 2011}\label{tab:sample}
+\small\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}l@{\hspace{12pt}}rrr@{}}\toprule
+Sample or mean & Pooled & JFK & LaGuardia\\
+\midrule
+\addlinespace[3pt]
+\multicolumn{4}{@{}l}{\textit{A. Eligible drop-offs}}\\
+All eligible drop-offs & 2,859,388 & 1,017,727 & 1,841,661\\
+Complete twelve-hour receipts & 2,652,834 & 940,511 & 1,712,323\\
+Of those with complete receipts, next pickup located & 2,631,413 & 930,086 & 1,701,327\\
+\addlinespace[3pt]
+\multicolumn{4}{@{}l}{\textit{B. Estimation samples}}\\
+Sixty-minute pickup regressions & 2,650,197 & 938,994 & 1,711,203\\
+Eventual next-pickup location regression & 2,628,820 & 928,569 & 1,700,251\\
+Receipts regressions & 2,650,197 & 938,994 & 1,711,203\\
+\addlinespace[3pt]
+\multicolumn{4}{@{}l}{\textit{C. Event-weighted means}}\\
+Mean flight delay (minutes) & 13.98 & 15.05 & 13.39\\
+Scheduled flights cancelled or diverted (percent) & 3.48 & 2.32 & 4.11\\
+Scheduled arrivals & 15.05 & 14.41 & 15.41\\
+Driver receipts in the first two hours (USD) & 42.07 & 37.93 & 44.34\\
+Driver receipts over twelve hours (USD) & 136.21 & 129.67 & 139.81\\
+\bottomrule\end{tabular}\end{adjustbox}
+\notes{\textit{Notes.} One observation is a passenger drop-off by a yellow taxi at JFK or LaGuardia. Panel B reports the observations used in estimation after fixed-effect singleton removal. Panel C gives equal weight to each of the 2,652,834 drop-offs with complete twelve-hour receipts before singleton removal. Flight measures refer to the airport and scheduled arrival hour corresponding to the drop-off. Driver receipts include fares and recorded tips from trips starting at any location within the indicated window.}
+\end{table}

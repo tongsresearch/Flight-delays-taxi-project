@@ -1,0 +1,39 @@
+\begin{table}[htbp]\centering
+\caption{Cumulative receipts by weather and commuting period, 2011}\label{tab:weather_main}
+\small\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}l@{\hspace{12pt}}rrr@{\hspace{12pt}}rrr@{}}\toprule
+\addlinespace[3pt]
+\multicolumn{7}{@{}l}{\textit{A. All drop-offs with complete receipts}}\\
+Weather and commuting period & \multicolumn{2}{r}{Share (\%)} & \multicolumn{2}{r}{Two hours} & \multicolumn{2}{r@{}}{Twelve hours}\\
+\midrule
+Off-peak, ordinary weather & \multicolumn{2}{r}{62.5} & \multicolumn{2}{r}{$-$0.187\sym{***}} & \multicolumn{2}{r@{}}{$-$0.210\sym{**}}\\
+ & \multicolumn{2}{r}{} & \multicolumn{2}{r}{(0.065)} & \multicolumn{2}{r@{}}{(0.087)}\\
+Off-peak, adverse weather & \multicolumn{2}{r}{7.1} & \multicolumn{2}{r}{$-$0.318\sym{***}} & \multicolumn{2}{r@{}}{$-$0.224\sym{*}}\\
+ & \multicolumn{2}{r}{} & \multicolumn{2}{r}{(0.102)} & \multicolumn{2}{r@{}}{(0.131)}\\
+Peak, ordinary weather & \multicolumn{2}{r}{26.9} & \multicolumn{2}{r}{$-$0.341\sym{***}} & \multicolumn{2}{r@{}}{$-$0.344\sym{**}}\\
+ & \multicolumn{2}{r}{} & \multicolumn{2}{r}{(0.102)} & \multicolumn{2}{r@{}}{(0.133)}\\
+Peak, adverse weather & \multicolumn{2}{r}{3.5} & \multicolumn{2}{r}{$-$0.477\sym{***}} & \multicolumn{2}{r@{}}{$-$0.390\sym{**}}\\
+ & \multicolumn{2}{r}{} & \multicolumn{2}{r}{(0.146)} & \multicolumn{2}{r@{}}{(0.176)}\\
+Observations (drop-offs) & \multicolumn{2}{r}{} & \multicolumn{2}{r}{2,650,197} & \multicolumn{2}{r@{}}{2,650,197}\\
+$R^2$ & \multicolumn{2}{r}{} & \multicolumn{2}{r}{0.303} & \multicolumn{2}{r@{}}{0.575}\\
+\midrule
+\addlinespace[3pt]
+\multicolumn{7}{@{}l}{\textit{B. By location of the next pickup}}\\
+ & \multicolumn{3}{c}{Two hours} & \multicolumn{3}{c}{Twelve hours}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Weather and commuting period & Same airport & City & Difference & Same airport & City & Difference\\
+\midrule
+Off-peak, ordinary weather & $-$0.170 & 0.064 & $-$0.234\sym{**} & $-$0.169 & 0.032 & $-$0.201\\
+ & (0.104) & (0.058) & (0.104) & (0.123) & (0.159) & (0.205)\\
+Off-peak, adverse weather & $-$0.490\sym{***} & 0.113 & $-$0.603\sym{***} & $-$0.413\sym{**} & 0.501\sym{**} & $-$0.915\sym{***}\\
+ & (0.157) & (0.105) & (0.183) & (0.178) & (0.213) & (0.270)\\
+Peak, ordinary weather & $-$0.484\sym{***} & $-$0.037 & $-$0.447\sym{**} & $-$0.416\sym{**} & $-$0.013 & $-$0.403\\
+ & (0.147) & (0.099) & (0.174) & (0.178) & (0.225) & (0.285)\\
+Peak, adverse weather & $-$0.669\sym{***} & $-$0.091 & $-$0.578\sym{**} & $-$0.346 & 0.131 & $-$0.477\\
+ & (0.251) & (0.104) & (0.255) & (0.305) & (0.222) & (0.393)\\
+Observations (drop-offs) & 1,372,995 & 713,589 &  & 1,372,995 & 713,589 & \\
+$R^2$ & \multicolumn{3}{c}{0.375} & \multicolumn{3}{c}{0.569}\\
+\bottomrule\end{tabular}\end{adjustbox}
+\notes{\textit{Notes.} One observation is a JFK or LaGuardia drop-off with complete receipts for the following twelve hours. Each coefficient gives the change in receipts from all pickup locations (USD) per ten additional minutes of mean arrival delay at that airport and hour. Receipts include fares and recorded tips on trips starting within two or twelve hours of drop-off, including zero when no trip starts. Peak covers weekdays 07:00--09:59 and 16:00--18:59; adverse weather means wind at or above the airport's 95th percentile or visibility at or below its 5th percentile. Share is the share of all drop-offs with complete receipts that fall in the group, before fixed-effect singleton removal. Panel B retains drop-offs whose immediate next pickup within twelve hours is at the airport of the drop-off (same airport) or in the five boroughs outside both airports (city). Its observations cover the four groups together. Difference is the same-airport slope less the city slope. In each regression every airport has four group-specific delay and cancellation slopes and an adverse-weather indicator for peak and for off-peak hours. Airport weights are estimation-sample drop-off shares, common to both paths in Panel B, where fixed effects and controls are specific to the path. All regressions include airport-specific fixed effects for driver, date, weekday-hour and inbound origin, calendar-hour fixed effects, and flight, weather and inbound-trip controls. $R^2$ includes the fixed effects. Parentheses give standard errors clustered by driver and date. One, two and three stars denote two-sided significance at 10, 5 and 1 percent.}
+\end{table}

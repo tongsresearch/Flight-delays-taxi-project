@@ -1,0 +1,20 @@
+\begin{table}[htbp]\centering
+\caption{Airport activity after delays and after cancellations or diversions, 2011}\label{tab:disruptions}
+\small\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}l@{\hspace{12pt}}rr@{\hspace{12pt}}rr@{}}\toprule
+ & \multicolumn{2}{c}{Domestic arrivals} & \multicolumn{2}{c}{Taxi pickups}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+ & Scheduled & Hours 2--5 & Scheduled & Hours 2--5\\
+Disruption in the scheduled hour & hour & after, sum & hour & after, sum\\
+\midrule
+Mean arrival delay, $+10$ minutes & $-$0.419\sym{***} & 0.429\sym{***} & $-$5.953\sym{***} & 10.119\sym{***}\\
+ & (0.034) & (0.046) & (0.736) & (1.370)\\
+Cancelled or diverted, $+10$ percentage points & $-$0.604\sym{***} & $-$0.158 & $-$8.977\sym{***} & 6.869\\
+ & (0.081) & (0.132) & (1.865) & (4.685)\\
+\midrule
+Observations (airport-hours) & \multicolumn{2}{c}{12,874} & \multicolumn{2}{c}{12,874}\\
+$R^2$ & \multicolumn{2}{c}{0.892} & \multicolumn{2}{c}{0.962}\\
+\bottomrule\end{tabular}\end{adjustbox}
+\notes{\textit{Notes.} One observation is an airport in a clock hour. For each outcome the airport-hour regression includes the mean arrival delay and the share of scheduled flights cancelled or diverted in every hour from $-3$ through $+12$, so each row holds the other kind of disruption fixed. The first row gives the change per ten additional minutes of mean arrival delay and repeats Table~\ref{tab:airport}. The second gives the change per ten additional percentage points of flights cancelled or diverted. Domestic arrivals count reporting carriers' flights by the hour they reach the gate. The estimates for hours 2--5 sum the four hourly coefficients. Estimates weight the two airports equally. All regressions include airport-specific fixed effects for date and weekday-hour, calendar-hour fixed effects, and flight and weather controls. Controls follow Table~\ref{tab:airport}. $R^2$ includes the fixed effects. Parentheses give standard errors clustered by date. One, two and three stars denote two-sided significance at 10, 5 and 1 percent.}
+\end{table}
