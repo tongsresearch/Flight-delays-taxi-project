@@ -1,0 +1,9 @@
+03:29:04 PICKUP_PATHS_COMPLETE 2012 | same airport 1288347 | city 610119 
+       outcome       term       estimate same_mean city_mean within_r2
+        <char>     <char>         <char>     <num>     <num>     <num>
+1:  receipts_2       same -0.103 (0.103)     58.40     42.51   0.00110
+2:  receipts_2       city  0.009 (0.064)     58.40     42.51   0.00110
+3:  receipts_2 difference -0.112 (0.107)     58.40     42.51   0.00110
+4: receipts_12       same -0.062 (0.126)    163.48    157.36   0.00025
+5: receipts_12       city  0.066 (0.147)    163.48    157.36   0.00025
+6: receipts_12 difference -0.128 (0.164)    163.48    157.36   0.00025

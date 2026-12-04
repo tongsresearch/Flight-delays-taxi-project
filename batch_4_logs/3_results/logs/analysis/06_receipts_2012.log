@@ -1,0 +1,94 @@
+03:27:25 RECEIPTS_COMPLETE 2012 | cohort 2448407 | with a trip in two hours 1975027 
+
+Table 4A (2012). Receipts by time (dollars)
+| | receipts_2 | receipts_late | receipts_12 |
+|---|---|---|---|
+| **Both** — delay, per 10 min | -0.128** | 0.039 | -0.088 |
+|  | (0.060) | (0.065) | (0.091) |
+| cancelled, per 10 pp | -0.184 | -0.231 | -0.415 |
+|  | (0.179) | (0.159) | (0.255) |
+| mean of outcome | 44.861 | 92.584 | 137.445 |
+| events | 2,445,548 | 2,445,548 | 2,445,548 |
+| **JFK** — delay, per 10 min | -0.182*** | 0.041 | -0.142 |
+|  | (0.064) | (0.092) | (0.119) |
+| cancelled, per 10 pp | -0.039 | 0.035 | -0.004 |
+|  | (0.304) | (0.272) | (0.417) |
+| mean of outcome | 40.193 | 90.150 | 130.343 |
+| events | 860,452 | 860,452 | 860,452 |
+| **LGA** — delay, per 10 min | -0.098 | 0.038 | -0.059 |
+|  | (0.077) | (0.073) | (0.111) |
+| cancelled, per 10 pp | -0.262 | -0.376* | -0.639** |
+|  | (0.179) | (0.196) | (0.277) |
+| mean of outcome | 47.394 | 93.906 | 141.300 |
+| events | 1,585,096 | 1,585,096 | 1,585,096 |
+
+Table 4B (2012). Two-hour receipts by place of pickup (dollars)
+| | receipts_2_same | receipts_2_outside |
+|---|---|---|
+| **Both** — delay, per 10 min | -0.087 | -0.041 |
+|  | (0.054) | (0.044) |
+| cancelled, per 10 pp | -0.091 | -0.093 |
+|  | (0.176) | (0.118) |
+| mean of outcome | 20.536 | 24.324 |
+| events | 2,445,548 | 2,445,548 |
+| **JFK** — delay, per 10 min | -0.242*** | 0.059 |
+|  | (0.067) | (0.051) |
+| cancelled, per 10 pp | 0.161 | -0.200 |
+|  | (0.283) | (0.159) |
+| mean of outcome | 22.231 | 17.962 |
+| events | 860,452 | 860,452 |
+| **LGA** — delay, per 10 min | -0.003 | -0.095* |
+|  | (0.063) | (0.055) |
+| cancelled, per 10 pp | -0.227 | -0.035 |
+|  | (0.199) | (0.150) |
+| mean of outcome | 19.616 | 27.778 |
+| events | 1,585,096 | 1,585,096 |
+
+Table 4C (2012). Two-hour receipts by margin
+| | any_pickup_2 | pickups_2 | receipts_per_trip |
+|---|---|---|---|
+| **Both** — delay, per 10 min | -0.032 | -0.007 | 0.017 |
+|  | (0.057) | (0.005) | (0.038) |
+| cancelled, per 10 pp | -0.019 | -0.019 | 0.069 |
+|  | (0.194) | (0.012) | (0.089) |
+| mean of outcome | 80.665 | 3.293 | 22.133 |
+| events | 2,445,548 | 1,971,832 | 1,971,832 |
+| **JFK** — delay, per 10 min | -0.060 | -0.000 | -0.077 |
+|  | (0.069) | (0.005) | (0.048) |
+| cancelled, per 10 pp | 0.163 | -0.024 | 0.041 |
+|  | (0.329) | (0.017) | (0.147) |
+| mean of outcome | 74.418 | 2.525 | 28.302 |
+| events | 860,452 | 639,672 | 639,672 |
+| **LGA** — delay, per 10 min | -0.017 | -0.011* | 0.062 |
+|  | (0.070) | (0.006) | (0.048) |
+| cancelled, per 10 pp | -0.117 | -0.017 | 0.083 |
+|  | (0.238) | (0.014) | (0.103) |
+| mean of outcome | 84.055 | 3.661 | 19.171 |
+| events | 1,585,096 | 1,332,160 | 1,332,160 |
+
+Text (2012). Receipts in hours 2 to 12 plus a share q of the first two hours (dollars); remaining shift (minutes)
+| | recoup_half | recoup_third | remaining_shift |
+|---|---|---|---|
+| **Both** — delay, per 10 min | -0.025 | -0.003 | -0.003 |
+|  | (0.073) | (0.069) | (0.136) |
+| cancelled, per 10 pp | -0.323* | -0.293* | -0.450 |
+|  | (0.193) | (0.177) | (0.359) |
+| mean of outcome | 115.014 | 107.538 | 284.864 |
+| events | 2,445,548 | 2,445,548 | 2,445,548 |
+| **JFK** — delay, per 10 min | -0.050 | -0.020 | -0.078 |
+|  | (0.102) | (0.097) | (0.180) |
+| cancelled, per 10 pp | 0.016 | 0.022 | 0.520 |
+|  | (0.318) | (0.295) | (0.582) |
+| mean of outcome | 110.246 | 103.547 | 277.080 |
+| events | 860,452 | 860,452 | 860,452 |
+| **LGA** — delay, per 10 min | -0.011 | 0.006 | 0.037 |
+|  | (0.086) | (0.080) | (0.159) |
+| cancelled, per 10 pp | -0.507** | -0.464** | -0.976** |
+|  | (0.223) | (0.210) | (0.428) |
+| mean of outcome | 117.603 | 109.704 | 289.090 |
+| events | 1,585,096 | 1,585,096 | 1,585,096 |
+           outcome     estimate         se         p
+            <char>        <num>      <num>     <num>
+1:     recoup_half -0.024555874 0.07335540 0.7380132
+2:    recoup_third -0.003291955 0.06920002 0.9620849
+3: remaining_shift -0.003409950 0.13584334 0.9799879

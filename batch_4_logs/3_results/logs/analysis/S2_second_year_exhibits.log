@@ -1,0 +1,61 @@
+03:43:13 table written: crossyear_compact 
+03:43:13 table written: bins_2012 
+
+Delay per 10 minutes, both airports: each year and the test of equality
+     panel            outcome          y2011          y2012 difference p_equal
+    <char>             <char>         <char>         <char>      <num>   <num>
+ 1:      A next_observed_same -0.617 (0.085) -0.264 (0.088)     -0.353   0.004
+ 2:      A        receipts_12 -0.255 (0.064) -0.088 (0.091)     -0.167   0.136
+ 3:      A         receipts_2 -0.257 (0.049) -0.128 (0.060)     -0.130   0.092
+ 4:      A      receipts_late  0.002 (0.048)  0.039 (0.065)     -0.037   0.647
+ 5:      B           next_any -0.506 (0.122) -0.077 (0.172)     -0.429   0.042
+ 6:      B     next_elsewhere  0.092 (0.022)  0.035 (0.035)      0.057   0.167
+ 7:      B     next_manhattan  0.212 (0.046)  0.091 (0.042)      0.121   0.051
+ 8:      B          next_none  0.512 (0.122)  0.084 (0.174)      0.428   0.044
+ 9:      B next_other_airport  0.151 (0.042)  0.115 (0.054)      0.036   0.602
+10:      B       next_outside  0.454 (0.075)  0.241 (0.090)      0.214   0.069
+11:      B          next_same -0.960 (0.159) -0.318 (0.214)     -0.642   0.016
+12:      B     next_unlocated -0.006 (0.004) -0.007 (0.008)      0.001   0.893
+13:      B receipts_2_outside -0.001 (0.031) -0.041 (0.044)      0.039   0.466
+14:      B    receipts_2_same -0.256 (0.048) -0.087 (0.054)     -0.169   0.018
+15:      C       any_pickup_2 -0.189 (0.064) -0.032 (0.057)     -0.156   0.068
+16:      C          pickups_2 -0.010 (0.004) -0.007 (0.005)     -0.002   0.697
+17:      C  receipts_per_trip  0.010 (0.028)  0.017 (0.038)     -0.007   0.888
+18:      D        recoup_half -0.126 (0.051) -0.025 (0.073)     -0.102   0.255
+19:      D       recoup_third -0.083 (0.049) -0.003 (0.069)     -0.080   0.344
+20:      D    remaining_shift -0.106 (0.113) -0.003 (0.136)     -0.102   0.563
+     panel            outcome          y2011          y2012 difference p_equal
+
+Recovery tests and the remaining shift, both airports
+    year         outcome estimate     se     p
+   <int>          <char>    <num>  <num> <num>
+1:  2011     recoup_half  -0.1263 0.0510 0.014
+2:  2011    recoup_third  -0.0834 0.0486 0.087
+3:  2011 remaining_shift  -0.1055 0.1130 0.351
+4:  2012     recoup_half  -0.0246 0.0734 0.738
+5:  2012    recoup_third  -0.0033 0.0692 0.962
+6:  2012 remaining_shift  -0.0034 0.1358 0.980
+
+Cancelled or diverted share, per 10 pp: airport pickups
+    year            term estimate    se
+   <int>          <char>    <num> <num>
+1:  2011  scheduled hour    -8.98  1.86
+2:  2011 hours 2-5 after     6.87  4.69
+3:  2012  scheduled hour    -4.43  2.73
+4:  2012 hours 2-5 after   -17.03 10.26
+
+The six prespecified outcomes against their criteria (2012)
+              sample criterion         outcome estimate_2012 se_2012    low   high p_2012 p_holm    met
+              <char>    <char>          <char>         <num>   <num>  <num>  <num>  <num>  <num> <lgcl>
+ 1:           common        C1       next_same        -0.318   0.214 -0.740  0.104  0.139  0.278  FALSE
+ 2:           common        C2    next_outside         0.241   0.090  0.063  0.419  0.008  0.033   TRUE
+ 3:           common        C3        next_any        -0.077   0.172 -0.415  0.260  0.653  0.653  FALSE
+ 4:           common        C4      receipts_2        -0.128   0.060 -0.245 -0.010  0.034  0.101  FALSE
+ 5:           common        C5   receipts_late         0.039   0.065 -0.088  0.167  0.545     NA  FALSE
+ 6:           common        C6 remaining_shift        -0.003   0.136 -0.271  0.264  0.980     NA   TRUE
+ 7: outcome-specific        C1       next_same        -0.309   0.214 -0.729  0.112  0.150  0.300  FALSE
+ 8: outcome-specific        C2    next_outside         0.234   0.086  0.066  0.403  0.007  0.026   TRUE
+ 9: outcome-specific        C3        next_any        -0.074   0.175 -0.418  0.270  0.672  0.672  FALSE
+10: outcome-specific        C4      receipts_2        -0.128   0.060 -0.245 -0.010  0.034  0.101  FALSE
+11: outcome-specific        C5   receipts_late         0.039   0.065 -0.088  0.167  0.545     NA  FALSE
+12: outcome-specific        C6 remaining_shift        -0.003   0.136 -0.271  0.264  0.980     NA   TRUE

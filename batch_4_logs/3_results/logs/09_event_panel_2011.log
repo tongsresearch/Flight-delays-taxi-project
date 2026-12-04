@@ -1,0 +1,19 @@
+02:18:43 EVENT_PANEL_COMPLETE 2011 events 2859388 | clock hours 6443 | drivers 36561 
+                                                                rule    kept
+                                                              <char>   <int>
+1:                                           airport drop-off events 3215010
+2:          S1 flights were scheduled to arrive in the drop-off hour 2948264
+3:              S2 at least one of them arrived, so delay is defined 2946307
+4:                    S3 weather and inbound-trip controls are known 2946307
+5:                  S4 both airports have an event in the clock hour 2859388
+6:                    S5 outside the Sandy days: the matching cohort 2859388
+7:                         of which: receipts complete for two hours 2788514
+8: of which: receipts complete for twelve hours: the earnings cohort 2652834
+   airport  events delay_min cancelled_pct next_same next_none next_unlocated
+    <char>   <int>     <num>         <num>     <num>     <num>          <num>
+1:     JFK 1017727      15.1          2.31     27.11     52.53           1.49
+2:     LGA 1841661      13.3          4.09     46.51     26.59           0.85
+   receipts_2 receipts_12
+        <num>       <num>
+1:      38.08      129.67
+2:      44.58      139.81

@@ -1,0 +1,18 @@
+03:38:12 MEASUREMENT_COMPLETE 2011 
+    panel              outcome estimate     se     p       n mean_y
+   <char>               <char>    <num>  <num> <num>   <int>  <num>
+1:      R receipts_2_surcharge  -0.2665 0.0496     0 2650197 42.637
+2:      U   next_same_recorded  -0.9646 0.1580     0 2650197 39.825
+3:      V            next_same  -0.9581 0.1580     0 2640568 39.678
+                                                         item        value
+                                                       <char>        <num>
+ 1:                                   drop-offs in the cohort 2.652834e+06
+ 2:                   mean surcharge over two hours (dollars) 5.682391e-01
+ 3:                          mean two-hour receipts (dollars) 4.206678e+01
+ 4:                   next record unlocated within 60 minutes 5.340000e+03
+ 5:                  of which classed by their recorded place 5.315000e+03
+ 6:                              of these at the same airport 3.506000e+03
+ 7: driver identifiers with more than 12000 trips in the year 7.200000e+01
+ 8:                         drop-offs under those identifiers 9.630000e+03
+ 9:                  most trips recorded under one identifier 2.021800e+04
+10:                       vehicles used under that identifier 2.020000e+02

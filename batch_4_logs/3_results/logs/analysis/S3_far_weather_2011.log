@@ -1,0 +1,29 @@
+03:43:06 FAR_WEATHER_COMPLETE 2011 
+     panel airport      outcome        stage estimate    se first_stage_F       n
+    <char>  <char>       <char>       <char>   <char> <num>         <num>   <int>
+ 1:      A     JFK    missing_n  first stage 0.227*** 0.031          55.2  938994
+ 2:      A     JFK   receipts_2 reduced form   -0.078 0.071            NA  938994
+ 3:      A     JFK   receipts_2 second stage   -0.345 0.303            NA  938994
+ 4:      A     JFK  receipts_12 reduced form   -0.010 0.125            NA  938994
+ 5:      A     JFK  receipts_12 second stage   -0.042 0.550            NA  938994
+ 6:      A     LGA    missing_n  first stage 0.139*** 0.035          15.5 1711203
+ 7:      A     LGA   receipts_2 reduced form    0.089 0.057            NA 1711203
+ 8:      A     LGA   receipts_2 second stage    0.643 0.479            NA 1711203
+ 9:      A     LGA  receipts_12 reduced form    0.044 0.113            NA 1711203
+10:      A     LGA  receipts_12 second stage    0.320 0.813            NA 1711203
+11:      B     JFK    missing_n  first stage 0.227*** 0.031          55.2  938994
+12:      B     JFK    next_same reduced form -0.487** 0.199            NA  938994
+13:      B     JFK    next_same second stage -2.142** 0.842            NA  938994
+14:      B     JFK next_outside reduced form 0.186*** 0.066            NA  938994
+15:      B     JFK next_outside second stage 0.819*** 0.294            NA  938994
+16:      B     LGA    missing_n  first stage 0.139*** 0.035          15.5 1711203
+17:      B     LGA    next_same reduced form    0.244 0.167            NA 1711203
+18:      B     LGA    next_same second stage    1.755 1.426            NA 1711203
+19:      B     LGA next_outside reduced form   -0.106 0.087            NA 1711203
+20:      B     LGA next_outside second stage   -0.767 0.715            NA 1711203
+     panel airport      outcome        stage estimate    se first_stage_F       n
+Key: <airport>
+   airport  events missing exposed events_exposed_pct
+    <char>   <int>   <num>   <num>              <num>
+1:     JFK  940511    2.77   1.090               53.7
+2:     LGA 1712323    3.09   1.516               58.7

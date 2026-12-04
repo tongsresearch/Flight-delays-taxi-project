@@ -1,0 +1,61 @@
+03:30:12 LONG_DELAYS_COMPLETE 2011 
+             bin  events mean_delay_min      share
+          <char>   <int>          <num>      <num>
+1: delay_under_5 1140254       2.027050 0.42982486
+2:    delay_5_15  844900       8.837967 0.31848959
+3:   delay_15_30  359827      21.074566 0.13563872
+4:   delay_30_60  184664      41.478247 0.06961008
+5:   delay_60_up  123189      97.921661 0.04643675
+
+Delay in bins, reference under 5 minutes
+Key: <scope, term>
+     scope        term         next_same     wait_minutes        receipts_2       receipts_12          none_12
+    <char>      <fctr>            <char>           <char>            <char>            <char>           <char>
+ 1:   Both  delay_5_15 -1.653*** (0.408)    0.531 (0.753) -0.377*** (0.122)    -0.175 (0.211)   -0.027 (0.099)
+ 2:   Both delay_15_30 -2.818*** (0.637)   1.744* (1.032) -0.923*** (0.194) -0.919*** (0.315)    0.046 (0.130)
+ 3:   Both delay_30_60 -3.599*** (0.989)   2.704* (1.490) -1.178*** (0.292) -1.135*** (0.419)    0.163 (0.181)
+ 4:   Both delay_60_up -6.934*** (1.765) 8.962*** (2.607) -1.741*** (0.527) -2.088*** (0.651) 0.849*** (0.289)
+ 5:    JFK  delay_5_15    -0.482 (0.502)   -1.223 (0.884)     0.029 (0.159)     0.033 (0.269)   -0.190 (0.117)
+ 6:    JFK delay_15_30  -2.023** (0.796)    1.336 (1.217)    -0.361 (0.227)    -0.445 (0.371)    0.124 (0.157)
+ 7:    JFK delay_30_60  -2.530** (1.228)    0.832 (1.808)   -0.603* (0.319)    -0.402 (0.500)   -0.030 (0.229)
+ 8:    JFK delay_60_up -6.835*** (2.189) 7.657*** (2.871)  -1.574** (0.620)   -1.584* (0.810)   0.598* (0.336)
+ 9:    LGA  delay_5_15 -2.295*** (0.564)    1.489 (1.013) -0.600*** (0.169)    -0.289 (0.294)    0.062 (0.131)
+10:    LGA delay_15_30 -3.254*** (0.856)    1.967 (1.437) -1.231*** (0.274) -1.180*** (0.416)    0.003 (0.179)
+11:    LGA delay_30_60 -4.185*** (1.353)   3.727* (2.116) -1.494*** (0.405) -1.538*** (0.587)    0.269 (0.260)
+12:    LGA delay_60_up -6.989*** (2.290) 9.676*** (3.321) -1.833*** (0.678) -2.365*** (0.853) 0.986*** (0.371)
+        outcome       n mean_y within_r2
+         <char>   <int>  <num>     <num>
+1:    next_same 2650197  39.69   0.00218
+2: wait_minutes 2637262 142.96   0.00037
+3:   receipts_2 2650197  42.07   0.00046
+4:  receipts_12 2650197 136.21   0.00027
+5:      none_12 2637262  13.98   0.00052
+
+Figure 4. Mean receipts after a drop-off in an hour with 60 minutes of mean delay or more
+                        path  hour     n hourly cumulative
+                      <char> <int> <int>  <num>      <num>
+ 1:             Same airport     1 68371  30.00      30.00
+ 2: Outside original airport     1 34169  16.46      16.46
+ 3:             Same airport     2 68371  27.34      57.34
+ 4: Outside original airport     2 34169  24.33      40.79
+ 5:             Same airport     3 68371  23.79      81.12
+ 6: Outside original airport     3 34169  22.76      63.55
+ 7:             Same airport     4 68371  21.25     102.37
+ 8: Outside original airport     4 34169  20.52      84.07
+ 9:             Same airport     5 68371  18.48     120.85
+10: Outside original airport     5 34169  18.22     102.28
+11:             Same airport     6 68371  15.22     136.07
+12: Outside original airport     6 34169  15.61     117.89
+13:             Same airport     7 68371  11.64     147.71
+14: Outside original airport     7 34169  12.73     130.63
+15:             Same airport     8 68371   8.25     155.96
+16: Outside original airport     8 34169   9.63     140.26
+17:             Same airport     9 68371   5.34     161.30
+18: Outside original airport     9 34169   6.40     146.66
+19:             Same airport    10 68371   3.07     164.37
+20: Outside original airport    10 34169   3.68     150.34
+21:             Same airport    11 68371   1.72     166.09
+22: Outside original airport    11 34169   2.19     152.53
+23:             Same airport    12 68371   1.18     167.27
+24: Outside original airport    12 34169   1.85     154.38
+                        path  hour     n hourly cumulative

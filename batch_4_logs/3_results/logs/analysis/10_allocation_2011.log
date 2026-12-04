@@ -1,0 +1,24 @@
+03:32:29 ALLOCATION_COMPLETE 2011 
+     panel  outcome                                                 term   estimate     se share   low  high ordinary     n
+    <char>   <char>                                               <char>     <char>  <num> <num> <num> <num>    <num> <int>
+ 1:      A  pickups                         Hours 2-5 after, all pickups  10.119***  1.370    NA    NA    NA       NA 12874
+ 2:      B  pickups                   Previous drop-off here, by hour +1      0.126  0.216   1.2  -3.0   5.4      5.4 12874
+ 3:      B  pickups              Previous drop-off here, from hour +2 on   2.131***  0.596  21.1  10.5  31.6     24.5 12874
+ 4:      B  pickups     Arrived empty; previous drop-off from hour +2 on   5.932***  1.101  58.6  45.3  71.9     36.0 12874
+ 5:      B  pickups          Arrived empty; previous drop-off by hour +1     -0.275  0.291  -2.7  -8.6   3.2     12.8 12874
+ 6:      B  pickups            No previous record within six clock hours   2.045***  0.432  20.2  12.4  28.1     20.4 12874
+ 7:      B  pickups                          Previous record not located   0.160***  0.033   1.6   0.9   2.3      0.8 12874
+ 8:      C  pickups     Previous drop-off from hour +2 on (rows 2 and 3)   8.063***  1.223  79.7  69.8  89.5     60.6 12874
+ 9:      D  pickups             Dropped off here from hour -2 to hour +1     0.562*  0.307   5.6  -0.2  11.3     13.7 12874
+10:      D  pickups Dropped off or picked up here from hour -2 to hour +     -0.313  0.549  -3.1 -14.2   8.1     28.4 12874
+11:      A receipts                         Hours 2-5 after, all pickups 322.981*** 44.205    NA    NA    NA       NA 12874
+12:      B receipts                   Previous drop-off here, by hour +1      5.745  8.011   1.8  -3.1   6.7      5.7 12874
+13:      B receipts              Previous drop-off here, from hour +2 on  63.089*** 19.267  19.5   9.7  29.4     22.9 12874
+14:      B receipts     Arrived empty; previous drop-off from hour +2 on 185.021*** 30.792  57.3  45.0  69.6     35.3 12874
+15:      B receipts          Arrived empty; previous drop-off by hour +1     -2.095 10.759  -0.6  -7.3   6.0     13.7 12874
+16:      B receipts            No previous record within six clock hours  65.419*** 14.188  20.3  12.4  28.1     21.4 12874
+17:      B receipts                          Previous record not located   5.802***  1.408   1.8   0.9   2.7      0.9 12874
+18:      C receipts     Previous drop-off from hour +2 on (rows 2 and 3) 248.110*** 38.188  76.8  66.3  87.4     58.3 12874
+19:      D receipts             Dropped off here from hour -2 to hour +1    19.108* 10.247   5.9  -0.2  12.0     13.2 12874
+20:      D receipts Dropped off or picked up here from hour -2 to hour +     -6.730 15.914  -2.1 -12.1   7.9     28.4 12874
+     panel  outcome                                                 term   estimate     se share   low  high ordinary     n

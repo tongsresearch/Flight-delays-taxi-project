@@ -1,0 +1,9 @@
+03:15:58 IDENTIFICATION_COMPLETE 2011 
+                       panel           outcome  estimate      se     p       n mean_y
+                      <char>            <char>     <num>   <num> <num>   <int>  <num>
+1: A no calendar-hour effect         next_same -1.111000 0.11500 0.000 2650197 39.693
+2: A no calendar-hour effect        receipts_2 -0.371000 0.05180 0.000 2650197 42.070
+3:            B inbound trip   inbound_minutes  0.013110 0.03960 0.741 2650197 30.603
+4:            B inbound trip     inbound_miles -0.000362 0.00209 0.862 2650197 12.117
+5:            B inbound trip       inbound_mph -0.014700 0.01730 0.396 2650197 25.270
+6:   C entry into the cohort complete_receipts  0.009047 0.02220 0.684 2856956 92.782

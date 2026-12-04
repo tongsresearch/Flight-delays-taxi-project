@@ -1,0 +1,6 @@
+02:23:39 FAR_WEATHER_COMPLETE 2011 | far flights 142037 of 192341 | exposed 18131 | unknown 1351 
+Key: <airport>
+   airport hours flights missing   far exposed unknown hours_exposed_pct
+    <char> <int>   <num>   <num> <num>   <num>   <num>             <num>
+1:     JFK  8760   10.78    2.20  8.21   0.825   0.095              41.9
+2:     LGA  8760   11.18    2.56  8.00   1.245   0.059              46.2

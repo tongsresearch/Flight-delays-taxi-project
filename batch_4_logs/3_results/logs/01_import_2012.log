@@ -1,0 +1,19 @@
+Initial monthly import
+01:39:58 2012 time rule equals the time-zone database at 8806 half-hours; 2 have no UTC instant 
+01:41:47 2012 month 1 trips 14969132 
+01:43:38 2012 month 2 trips 14983521 
+01:45:37 2012 month 3 trips 16146923 
+01:47:30 2012 month 4 trips 15477914 
+01:49:26 2012 month 5 trips 15567525 
+01:51:19 2012 month 6 trips 15096468 
+01:53:06 2012 month 7 trips 14379307 
+01:54:56 2012 month 8 trips 14381752 
+01:56:43 2012 month 9 trips 14546854 
+01:58:32 2012 month 10 trips 14522315 
+02:00:16 2012 month 11 trips 13776030 
+02:02:06 2012 month 12 trips 14696583 
+02:02:06 IMPORT_COMPLETE 2012 trips 178544324 
+
+Resumed build from the completed import checkpoint
+02:24:13 2012 time rule equals the time-zone database at 8806 half-hours; 2 have no UTC instant 
+02:24:13 IMPORT_COMPLETE 2012 trips 178544324 

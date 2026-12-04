@@ -1,0 +1,10 @@
+02:15:22 FLIGHTS_COMPLETE 2011 flights 192341 | scheduled arrival not reproduced, left out: 0 
+Key: <airport>
+   airport hours no_flight_scheduled none_arrived flights cancelled diverted
+    <char> <int>               <int>        <int>   <int>     <int>    <int>
+1:     JFK  8760                1380           55   94401      2594      400
+2:     LGA  8760                2158           48   97940      4658      434
+   landings mean_delay_min mean_cancelled_pct
+      <int>          <num>              <num>
+1:    91408           15.6               3.08
+2:    92849           15.7               4.92

@@ -1,0 +1,24 @@
+02:23:31 AIRPORT_HOURS_COMPLETE 2011 airport-hours 12886 | pickups 5178666 | without known receipts 24765 | hours without a card trip 1 
+Key: <airport>
+   airport hours pickups receipts landings tip_dollars tip_rate
+    <char> <int>   <num>    <num>    <num>       <num>    <num>
+1:     JFK  6443   323.2    13428     12.8        6.93    16.69
+2:     LGA  6443   480.6    13394     14.1        5.13    20.02
+        class pickups share
+       <char>   <num> <num>
+ 1:        j0  640094  12.4
+ 2:        j1  734602  14.2
+ 3:        j2  144713   2.8
+ 4:        j3   24453   0.5
+ 5:        j4    5392   0.1
+ 6:        j5    1430   0.0
+ 7:        j6     578   0.0
+ 8:        e0  707403  13.7
+ 9:        e1 1243052  24.0
+10:        e2  393502   7.6
+11:        e3  119879   2.3
+12:        e4   40222   0.8
+13:        e5   16529   0.3
+14:        e6    8438   0.2
+15: unlocated   42185   0.8
+16:     start 1056194  20.4
