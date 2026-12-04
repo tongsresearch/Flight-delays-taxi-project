@@ -1,0 +1,2 @@
+trips,last_trips,time_not_ok,time_not_unique,dropoff_not_after_pickup,place_not_ok,pickup_place_missing,dropoff_place_missing,amounts_not_ok,distance_missing,meter_time_missing,passengers_missing
+178544324,40383,455497,43408,412089,4317333,4078670,4170269,482607,3772588,409510,1274858

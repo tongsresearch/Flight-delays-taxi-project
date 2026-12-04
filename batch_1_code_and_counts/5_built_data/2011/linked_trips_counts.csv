@@ -1,0 +1,2 @@
+trips,same_pickup_time,overlaps_own_trip,vehicle_conflict,sequence_not_ok,pickup_place_missing,dropoff_place_missing,dropoff_jfk,dropoff_lga,dropoff_manhattan,dropoff_other,gap_missing
+176897199,3654,316326,18830,333046,4157315,4030357,1273687,2138800,153745423,15708932,53370
