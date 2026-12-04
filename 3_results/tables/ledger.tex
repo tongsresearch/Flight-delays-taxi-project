@@ -1,0 +1,43 @@
+\begin{table}[htbp]\centering
+\caption{Allocation of the additional airport pickups and receipts in hours 2--5 after a delayed hour, 2011}\label{tab:ledger}
+\small\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrr@{\hspace{11pt}}rrr@{}}\toprule
+ & \multicolumn{3}{c}{Airport pickups} & \multicolumn{3}{c}{Receipts (USD)}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+ &  & Share of & Usual &  & Share of & Usual\\
+Drivers & Additional & additional & share & Additional & additional & share\\
+\midrule
+\addlinespace[3pt]
+\multicolumn{7}{@{}l}{\textit{A. All drivers}}\\
+All airport pickups & 10.119\sym{***} & 100.0 & 100.0 & 322.981\sym{***} & 100.0 & 100.0\\
+ & (1.370) &  &  & (44.205) &  & \\
+\addlinespace[3pt]
+\multicolumn{7}{@{}l}{\textit{B. By where and when the driver's previous trip ended}}\\
+\multicolumn{7}{@{}l}{Previous trip ended in hour $+1$ or earlier}\\
+\quad At this airport & 0.126 & 1.2 & 5.4 & 5.745 & 1.8 & 5.7\\
+ & (0.216) & [$-$3.0, 5.4] &  & (8.011) & [$-$3.1, 6.7] & \\
+\quad Elsewhere & $-$0.275 & $-$2.7 & 12.8 & $-$2.095 & $-$0.6 & 13.7\\
+ & (0.291) & [$-$8.6, 3.2] &  & (10.759) & [$-$7.3, 6.0] & \\
+\multicolumn{7}{@{}l}{Previous trip ended in hour $+2$ or later}\\
+\quad At this airport & 2.131\sym{***} & 21.1 & 24.5 & 63.089\sym{***} & 19.5 & 22.9\\
+ & (0.596) & [10.5, 31.6] &  & (19.267) & [9.7, 29.4] & \\
+\quad Elsewhere & 5.932\sym{***} & 58.6 & 36.0 & 185.021\sym{***} & 57.3 & 35.3\\
+ & (1.101) & [45.3, 71.9] &  & (30.792) & [45.0, 69.6] & \\
+\quad At this airport or elsewhere & 8.063\sym{***} & 79.7 & 60.6 & 248.110\sym{***} & 76.8 & 58.3\\
+ & (1.223) & [69.8, 89.5] &  & (38.188) & [66.3, 87.4] & \\
+No trip in the previous six clock hours & 2.045\sym{***} & 20.2 & 20.4 & 65.419\sym{***} & 20.3 & 21.4\\
+ & (0.432) & [12.4, 28.1] &  & (14.188) & [12.4, 28.1] & \\
+Previous trip not located & 0.160\sym{***} & 1.6 & 0.8 & 5.802\sym{***} & 1.8 & 0.9\\
+ & (0.033) & [0.9, 2.3] &  & (1.408) & [0.9, 2.7] & \\
+\addlinespace[3pt]
+\multicolumn{7}{@{}l}{\textit{C. By whether the driver was at this airport in the exposure window, hours $-2$ to $+1$}}\\
+Dropped off here & 0.562\sym{*} & 5.6 & 13.7 & 19.108\sym{*} & 5.9 & 13.2\\
+ & (0.307) & [$-$0.2, 11.3] &  & (10.247) & [$-$0.2, 12.0] & \\
+Dropped off or picked up here & $-$0.313 & $-$3.1 & 28.4 & $-$6.730 & $-$2.1 & 28.4\\
+ & (0.549) & [$-$14.2, 8.1] &  & (15.914) & [$-$12.1, 7.9] & \\
+\midrule
+\multicolumn{4}{@{}l}{Observations (airport-hours)} & \multicolumn{3}{r@{}}{12,874}\\
+\bottomrule\end{tabular}\end{adjustbox}
+\notes{\textit{Notes.} One observation is an airport in a clock hour; hour 0 is the scheduled arrival hour whose delay is measured. Additional is the change in airport pickups, or in their fares and recorded tips, summed over hours $+2$ through $+5$, per ten additional minutes of mean delay in hour 0. It sums coefficients of equation (2), estimated separately for pickups classed by the driver's previous record, with the airports weighted equally. Share of additional divides it by the Panel A total; brackets give the 95 percent delta-method interval. Usual share is the same ratio with mean pickups, or receipts, per hour in place of the coefficients. Both are in percent. A category whose share of additional exceeds its usual share collects more of the returning business than of ordinary business. Panel B assigns each pickup to one category by where and in which hour the driver's immediately preceding trip ended; a driver whose previous trip ended elsewhere reached the airport without a passenger. The row for this airport or elsewhere adds the two rows above it; the other six rows sum to Panel A. Panel C uses the driver identifier to find drivers with a drop-off, or with a drop-off or a pickup, at this airport in hours $-2$ through $+1$, whatever they did in between. They also appear in Panel B. All regressions include airport-specific fixed effects for date and weekday-hour, calendar-hour fixed effects, and flight and weather controls. Controls follow Table~\ref{tab:airport}. $R^2$, which includes the fixed effects, is 0.962 for the regression of all pickups and 0.953 for that of all receipts. Parentheses give standard errors clustered by date. One, two and three stars denote two-sided significance at 10, 5 and 1 percent.}
+\end{table}

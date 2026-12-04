@@ -1,0 +1,38 @@
+\begin{table}[htbp]\centering
+\caption{Receipts by horizon, pickup location and margin, 2011}\label{tab:receipts}
+\small\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}l@{\hspace{12pt}}rrr@{}}\toprule
+Outcome & Pooled & JFK & LaGuardia\\
+\midrule
+\addlinespace[3pt]
+\multicolumn{4}{@{}l}{\textit{A. Citywide receipts by horizon}}\\
+First two hours (USD) & $-$0.257\sym{***} & $-$0.279\sym{***} & $-$0.245\sym{***}\\
+ & (0.049) & (0.070) & (0.064)\\
+Hours 2--12 (USD) & 0.002 & 0.009 & $-$0.001\\
+ & (0.048) & (0.059) & (0.062)\\
+Twelve hours (USD) & $-$0.255\sym{***} & $-$0.270\sym{***} & $-$0.247\sym{***}\\
+ & (0.064) & (0.083) & (0.081)\\
+Observations (complete-receipts sample) & 2,650,197 & 938,994 & 1,711,203\\
+\addlinespace[3pt]
+\multicolumn{4}{@{}l}{\textit{B. First two hours by pickup location}}\\
+Same airport, first two hours & $-$0.256\sym{***} & $-$0.339\sym{***} & $-$0.211\sym{***}\\
+ & (0.048) & (0.067) & (0.065)\\
+Outside, first two hours & $-$0.001 & 0.060\sym{*} & $-$0.035\\
+ & (0.031) & (0.032) & (0.042)\\
+Observations (complete-receipts sample) & 2,650,197 & 938,994 & 1,711,203\\
+\addlinespace[3pt]
+\multicolumn{4}{@{}l}{\textit{C1. Probability of a pickup within two hours}}\\
+Any pickup, 0--2 h (pp) & $-$0.189\sym{***} & $-$0.330\sym{***} & $-$0.111\\
+ & (0.064) & (0.097) & (0.075)\\
+Observations (complete-receipts sample) & 2,650,197 & 938,994 & 1,711,203\\
+\addlinespace[3pt]
+\multicolumn{4}{@{}l}{\textit{C2. Trips and receipts conditional on a pickup within two hours}}\\
+Pickups, 0--2 h, given a pickup & $-$0.010\sym{***} & $-$0.003 & $-$0.013\sym{***}\\
+ & (0.004) & (0.004) & (0.005)\\
+USD per trip, 0--2 h, given a pickup & 0.010 & 0.044 & $-$0.007\\
+ & (0.028) & (0.034) & (0.035)\\
+Observations (pickup within two hours) & 2,152,364 & 708,213 & 1,444,151\\
+\bottomrule\end{tabular}\end{adjustbox}
+\notes{\textit{Notes.} Each observation is a 2011 yellow-taxi drop-off at JFK or LaGuardia with complete receipts for the following twelve hours. Each dollar coefficient gives the change in fare plus recorded tips per ten additional minutes of mean arrival delay. Trips enter by pickup time measured from the initial drop-off. The twelve-hour sum includes the first two hours. Panels A, B and C1 retain events with zero pickups. Panel B assigns receipts from every trip in the first two hours by pickup location. Panel C1 measures the probability of any pickup in percentage points. Panel C2 requires at least one pickup in those two hours. Pooled coefficients average the two airport slopes using their shares of estimation events. All regressions include airport-specific fixed effects for driver, date, weekday-hour and inbound origin, calendar-hour fixed effects, and flight, weather and inbound-trip controls. Flight controls include the cancelled or diverted share and scheduled arrivals; weather controls include wind, visibility, temperature, precipitation and a missing-precipitation indicator. Scheduled arrivals, wind, visibility and temperature enter in levels and squares. Inbound-trip controls are duration and distance. $R^2$, which includes the fixed effects, lies between 0.299 and 0.575 across the regressions of the table. Parentheses give standard errors clustered by driver and date. One, two and three stars denote two-sided significance at 10, 5 and 1 percent.}
+\end{table}
